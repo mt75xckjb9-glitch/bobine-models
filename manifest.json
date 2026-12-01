@@ -1,0 +1,15 @@
+{
+  "format": "bobine-models",
+  "version": 1,
+  "baseURL": "https://github.com/mt75xckjb9-glitch/bobine-models/releases/download/v1",
+  "components": [
+    {"id": "bobine-vision-a", "label": "Classifieur d'images", "version": "1", "license": "Apache-2.0",
+     "files": [{"name": "bobine-vision-a.mlpackage.zip", "size": 158580250, "sha256": "9256f013dfbb6e42d637cc05563318dab278b996a1aecfe748cdfc9039a21d63"}]},
+    {"id": "bobine-vision-b", "label": "Encodeur de scènes", "version": "1", "license": "MIT",
+     "files": [{"name": "bobine-vision-b.mlpackage.zip", "size": 162700417, "sha256": "eac17bd5b03d1d766830d316b21a7f42813f642dff04d2d4d18ca94061a6157e"},
+               {"name": "bobine-vision-b-prompts.json", "size": 205215, "sha256": "3c06a8420c7c80bfed089a704e992107c7dc6d6554c2e55cf5c92ffaffd70c52"}]},
+    {"id": "bobine-helper", "label": "Module de détail (optionnel)", "version": "1", "license": "AGPL-3.0-only",
+     "platform": "macos-arm64", "files": [{"name": "bobine-helper-macos-arm64.zip", "size": 71579757, "sha256": "2218bb239fa45593384037744210220100222ffa66e25512485e44cff6b46c3e"}],
+     "source": "bobine-helper-src.zip"}
+  ]
+}
